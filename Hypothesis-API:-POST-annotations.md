@@ -1,7 +1,7 @@
 Tracking issue: https://github.com/bibliotechie/antithesis/issues/8
 
 ## What it does
-Creates a new annotation.
+A `POST` request to `/annotations` creates a new annotation.
 
 ## Do we need it?
 We could ostensibly hack our way around it while developing, but yes, we certainly need it for a MVP.
