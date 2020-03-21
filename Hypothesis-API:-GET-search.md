@@ -1,7 +1,7 @@
 Tracking issue: https://github.com/bibliotechie/antithesis/issues/9
 
 ## What it does
-Returns some number of annotations matching a query. This appears to be the primary way of actually retrieving annotations.
+A `GET` request to `/search` returns some number of annotations matching a query. This appears to be the primary way of actually retrieving annotations.
 
 ## Do we need it?
 We likely don't need everything, at least not for an MVP, but at the very least, "get all annotations on this page" is a must-have.
