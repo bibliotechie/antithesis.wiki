@@ -1,4 +1,4 @@
-Tracking issue: https://github.com/bibliotechie/antithesis/issues/6
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/7
 
 ## What it does
 A GET request to the root (e.g., `api.example.com/api/`) returns a JSON representation of the available API endpoints.
