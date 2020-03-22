@@ -11,14 +11,14 @@ We are currently targeting v1 of the API. v2 (experimental) is basically the sam
 
 ## The API
 
-|Request|Endpoint|
-|-------|--------|
+|Request|Endpoint|Link|
+|-------|--------|----|
 || general |
-|GET    |/|
+|GET    |/|[[Hypothesis API: GET root]]|
 || annotations |
-|POST   |/annotations|
-|GET    |/search|
-|GET    |/annotations/{id}|
+|POST   |/annotations|[[Hypothesis API: POST annotations]]|
+|GET    |/search|[[Hypothesis API: GET search]]|
+|GET    |/annotations/{id}|[[Hypothesis API: GET annotations {id}]]|
 |PATCH  |/annotations/{id}|
 |DEL    |/annotations/{id}|
 |PUT    |/annotations/{id}/flag|
