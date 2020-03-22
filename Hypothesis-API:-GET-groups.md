@@ -1,0 +1,52 @@
+Tracking issue: TBD
+
+## What it does
+A `GET` request to `/groups` returns the list of groups corresponding to the given query.
+
+## Do we need it?
+The MVP doesn't need groups as a feature, but either the server needs to implement some form of this endpoint or the client needs to have calls to it removed. Right now the planned strategy is to implement a static response.
+
+## What it looks like
+This is from a page load request while logged out.
+
+Params:
+```
+{
+  "Query String": {
+    "document_uri": "https://web.hypothes.is/blog/100000-annotations/",
+    "expand": [
+      "organization",
+      "scopes"
+    ]
+  }
+}
+```
+
+Response:
+```
+{
+  "JSON": [
+    {
+      "id": "__world__",
+      "groupid": null,
+      "name": "Public",
+      "organization": {
+        "id": "__default__",
+        "default": true,
+        "logo": "https://hypothes.is/organizations/__default__/logo",
+        "name": "Hypothesis"
+      },
+      "public": true,
+      "scoped": false,
+      "type": "open",
+      "scopes": {
+        "enforced": false,
+        "uri_patterns": []
+      },
+      "links": {
+        "html": "https://hypothes.is/groups/__world__/public"
+      }
+    }
+  ]
+}
+```
