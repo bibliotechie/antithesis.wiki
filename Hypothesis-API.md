@@ -19,14 +19,14 @@ We are currently targeting v1 of the API. v2 (experimental) is basically the sam
 |POST   |/annotations|[[Hypothesis API: POST annotations]]|
 |GET    |/search|[[Hypothesis API: GET search]]|
 |GET    |/annotations/{id}|[[Hypothesis API: GET annotations {id}]]|
-|PATCH  |/annotations/{id}|
-|DEL    |/annotations/{id}|
-|PUT    |/annotations/{id}/flag|
-|PUT    |/annotations/{id}/hide|
-|DEL    |/annotations/{id}/hide|
+|PATCH  |/annotations/{id}|[[Hypothesis API: PATCH annotations {id}]]|
+|DEL    |/annotations/{id}|[[Hypothesis API: DEL annotations {id}]]|
+|PUT    |/annotations/{id}/flag|[[Hypothesis API: PUT annotations {id} flag]]|
+|PUT    |/annotations/{id}/hide|[[Hypothesis API: PUT annotations {id} hide]]|
+|DEL    |/annotations/{id}/hide|[[Hypothesis API: DEL annotations {id} hide]]|
 || groups |
-|GET    |/groups|
-|POST   |/groups|
+|GET    |/groups|[[Hypothesis API: GET groups]]|
+|POST   |/groups|[[Hypothesis API: POST groups]]|
 |GET    |/groups/{id}|
 |PATCH  |/groups/{id}|
 |PUT    |/groups/{id}|
