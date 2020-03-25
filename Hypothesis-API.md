@@ -15,6 +15,7 @@ We are currently targeting v1 of the API. v2 (experimental) is basically the sam
 |-------|----------------------------|-----------------------------------------------------|
 |       | **General**                |                                                     |
 |GET    |/                           | [[Hypothesis API: GET root]]                        |
+|GET    |/links                      | [[Hypothesis API: GET links]]                       |
 |       | **Annotations**            |                                                     |
 |POST   |/annotations                | [[Hypothesis API: POST annotations]]                |
 |GET    |/search                     | [[Hypothesis API: GET search]]                      |
