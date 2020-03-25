@@ -11,34 +11,35 @@ We are currently targeting v1 of the API. v2 (experimental) is basically the sam
 
 ## The API
 
-|Request|           Endpoint         | Link                                          |
-|-------|----------------------------|-----------------------------------------------|
-|       | **General**                |                                               |
-|GET    |/                           | [[Hypothesis API: GET root]]                  |
-|       | **Annotations**            |                                               |
-|POST   |/annotations                | [[Hypothesis API: POST annotations]]          |
-|GET    |/search                     | [[Hypothesis API: GET search]]                |
-|GET    |/annotations/{id}           | [[Hypothesis API: GET annotations {id}]]      |
-|PATCH  |/annotations/{id}           | [[Hypothesis API: PATCH annotations {id}]]    |
-|DEL    |/annotations/{id}           | [[Hypothesis API: DEL annotations {id}]]      |
-|PUT    |/annotations/{id}/flag      | [[Hypothesis API: PUT annotations {id} flag]] |
-|PUT    |/annotations/{id}/hide      | [[Hypothesis API: PUT annotations {id} hide]] |
-|DEL    |/annotations/{id}/hide      | [[Hypothesis API: DEL annotations {id} hide]] |
-|       | **Groups**                 |                                               |
-|GET    |/groups                     | [[Hypothesis API: GET groups]]                |
-|POST   |/groups                     | [[Hypothesis API: POST groups]]               |
-|GET    |/groups/{id}                |
-|PATCH  |/groups/{id}                |
-|PUT    |/groups/{id}                |
-|GET    |/groups/{id}/members        |
-|DEL    |/groups/{id}/members/{user} |
-|       | **Profile**                |
-|GET    |/profile                    |
-|GET    |/profile/groups             |
-|       | **Users**                  |
-|POST   |/users                      |
-|GET    |/users/{user}               |
-|PATCH  |/users/{username}           |
+|Request|           Endpoint         | Link                                                |
+|-------|----------------------------|-----------------------------------------------------|
+|       | **General**                |                                                     |
+|GET    |/                           | [[Hypothesis API: GET root]]                        |
+|       | **Annotations**            |                                                     |
+|POST   |/annotations                | [[Hypothesis API: POST annotations]]                |
+|GET    |/search                     | [[Hypothesis API: GET search]]                      |
+|GET    |/annotations/{id}           | [[Hypothesis API: GET annotations {id}]]            |
+|PATCH  |/annotations/{id}           | [[Hypothesis API: PATCH annotations {id}]]          |
+|DEL    |/annotations/{id}           | [[Hypothesis API: DEL annotations {id}]]            |
+|PUT    |/annotations/{id}/flag      | [[Hypothesis API: PUT annotations {id} flag]]       |
+|PUT    |/annotations/{id}/hide      | [[Hypothesis API: PUT annotations {id} hide]]       |
+|DEL    |/annotations/{id}/hide      | [[Hypothesis API: DEL annotations {id} hide]]       |
+|       | **Groups**                 |                                                     |
+|GET    |/groups                     | [[Hypothesis API: GET groups]]                      |
+|POST   |/groups                     | [[Hypothesis API: POST groups]]                     |
+|GET    |/groups/{id}                | [[Hypothesis API: GET groups {id}]]                 |
+|PATCH  |/groups/{id}                | [[Hypothesis API: PATCH groups {id}]]               |
+|PUT    |/groups/{id}                | [[Hypothesis API: PUT groups {id}]]                 |
+|GET    |/groups/{id}/members        | [[Hypothesis API: GET groups {id} members]]         |
+|POST   |/groups/{id}/members/{user} | [[Hypothesis API: POST groups {id} members {user}]] |
+|DEL    |/groups/{id}/members/{user} | [[Hypothesis API: DEL groups {id} members {user}]]  |
+|       | **Profile**                |                                                     |
+|GET    |/profile                    | [[Hypothesis API: GET profile]]                     |
+|GET    |/profile/groups             | [[Hypothesis API: GET profile groups]]              |
+|       | **Users**                  |                                                     |
+|POST   |/users                      | [[Hypothesis API: POST users]]                      |
+|GET    |/users/{user}               | [[Hypothesis API: GET users user]]                  |
+|PATCH  |/users/{username}           |[[Hypothesis API: PATCH users username]]             |
 
 
 
