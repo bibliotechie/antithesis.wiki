@@ -4,7 +4,23 @@ Tracking issue: TBD
 A `GET` request to `/profile/groups` returns an array of groups the user who made the request is a member of.
 
 ## Do we need it?
-We've yet to record where this is used, but at first inspection it does not seem necessary for MVP. If that is correct, then it won't be needed until at the very least until/unless groups are implemented as a feature.
+It is used by the client, even when logged out (though only barely). Easiest thing to do for MVP would be a minimal, static response. If we rely on groups as a backend or implement them as a feature, a more thorough implementation will be needed in the future.
 
 ## What it looks like
-Not yet recorded; for now, just look at [the official API docs](https://h.readthedocs.io/en/latest/api-reference/v1/#tag/profile/paths/~1profile~1groups/get).
+Recorded from a page load while logged out.
+
+Params:
+```
+{
+  "Query String": {
+    "expand": [
+      "organization",
+      "scopes"
+    ]
+  }
+}
+```
+
+Response: `[]`
+
+See also: [the official API docs](https://h.readthedocs.io/en/latest/api-reference/v1/#tag/profile/paths/~1profile~1groups/get).
