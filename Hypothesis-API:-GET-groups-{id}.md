@@ -1,0 +1,10 @@
+Tracking issue: TBD
+
+## What it does
+A `GET` request to `/groups/{id}` returns the requested group.
+
+## Do we need it?
+As of yet, there is no indication we need it for MVP, nor is there any immediately obvious reason to implement this feature. Further testing may change this.
+
+## What it looks like
+Not yet recorded; for now, just look at [the official API docs](https://h.readthedocs.io/en/latest/api-reference/v1/#tag/groups/paths/~1groups~1{id}/get).
