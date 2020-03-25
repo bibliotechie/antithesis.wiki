@@ -38,8 +38,8 @@ We are currently targeting v1 of the API. v2 (experimental) is basically the sam
 |GET    |/profile/groups             | [[Hypothesis API: GET profile groups]]              |
 |       | **Users**                  |                                                     |
 |POST   |/users                      | [[Hypothesis API: POST users]]                      |
-|GET    |/users/{user}               | [[Hypothesis API: GET users user]]                  |
-|PATCH  |/users/{username}           |[[Hypothesis API: PATCH users username]]             |
+|GET    |/users/{user}               | [[Hypothesis API: GET users {user}]]                |
+|PATCH  |/users/{username}           | [[Hypothesis API: PATCH users {username}]]          |
 
 
 
