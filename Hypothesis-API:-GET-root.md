@@ -1,7 +1,7 @@
 Tracking issue: https://github.com/bibliotechie/antithesis/issues/7
 
 ## What it does
-A `GET` request to `/`, i.e., the root (e.g., `api.example.com/api/`), returns a JSON representation of the available API endpoints.
+A `GET` request to `/`, i.e., the root (e.g., `api.example.com/api/`), returns a JSON representation of the available API endpoints. It refers to itself as "index".
 
 ## Do we need it?
 The client requests it, even when logged out, but we don't yet know why. Requires more investigation.
