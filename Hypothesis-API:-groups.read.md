@@ -1,7 +1,7 @@
 Tracking issue: TBD
 
 ## What it does
-A `GET` request to `/groups` returns the list of groups corresponding to the given query.
+A `GET` request to `/groups` returns the list of groups corresponding to the given query. Not to be confused with [[group.read|Hypothesis API: group.read]].
 
 ## Do we need it?
 The MVP doesn't need groups as a feature, but either the server needs to implement some form of this endpoint or the client needs to have calls to it removed. Right now the planned strategy is to implement a static response.
