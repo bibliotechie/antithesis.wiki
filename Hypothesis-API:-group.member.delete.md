@@ -1,7 +1,7 @@
 Tracking issue: TBD
 
 ## What it does
-A `DELETE` request to `/groups/{id}/members/{user}` removes a user from the group.
+A `DELETE` request to `/groups/{id}/members/{user}` removes a user from the group. Note the difference between the name and the endpoint.
 
 ## Do we need it?
 There is no reason to implement this until/unless we implement groups as a feature.
