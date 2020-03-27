@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/17
 
 ## What it does
 A `GET` request to `/groups/{id}` returns the requested group. Note the difference between the name and the endpoint. Also, not to be confused with [[groups.read|Hypothesis API: groups.read]].
