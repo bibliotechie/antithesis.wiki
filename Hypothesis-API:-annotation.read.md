@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/10
 
 ## What it does
 A `GET` request to `/annotations/{id}` fetches the annotation with that id.
