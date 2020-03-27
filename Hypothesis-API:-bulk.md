@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/31
 
 ## What it does
 A `POST` request to `/bulk` does bulk operations. What this means is unknown, as it's not documented anywhere, and has yet to be seen in use. The [[API index|Hypothesis API: index]] does list it, describing it as "Perform multiple operations in one call".
