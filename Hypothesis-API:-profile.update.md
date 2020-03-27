@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/26
 
 ## What it does
 A `PATCH` request to `/profile` modifies profile information for the user who made the request. Note that this endpoint is not documented upstream, but is listed in [[the index|Hypothesis API: GET root]].
