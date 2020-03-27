@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/28
 
 ## What it does
 A `GET` request to `/users/{user}` returns the information for that user. Note that this is not for browsing user profiles, as it's intended to be run by an authority with the requisite authorization, not regular users.
