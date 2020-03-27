@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/16
 
 ## What it does
 A `GET` request to `/groups` returns the list of groups corresponding to the given query. Not to be confused with [[group.read|Hypothesis API: group.read]].
