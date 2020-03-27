@@ -18,6 +18,7 @@ For now, we are only targeting portions of the API that are actually used by [th
 |       | **General**                |                                            |
 |GET    |/                           | [[Hypothesis API: index]]                  |
 |GET    |/links                      | [[Hypothesis API: links]]                  |
+|POST   |/bulk                       | [[Hypothesis API: bulk]]                   |
 |       | **Annotations**            |                                            |
 |GET    |/search                     | [[Hypothesis API: search]]                 |
 |POST   |/annotations                | [[Hypothesis API: annotation.create]]      |
