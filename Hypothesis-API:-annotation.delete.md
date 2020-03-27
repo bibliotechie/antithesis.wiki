@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/11
 
 ## What it does
 A `DELETE` request to `/annotations/{id}` deletes the annotation with that id.
