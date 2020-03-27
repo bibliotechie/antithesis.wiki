@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/25
 
 ## What it does
 A `GET` request to `/profile/groups` returns an array of groups the user who made the request is a member of.
