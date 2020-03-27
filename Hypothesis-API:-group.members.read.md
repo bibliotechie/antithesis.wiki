@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/21
 
 ## What it does
 A `GET` request to `/groups/{id}/members` returns a list of all members of the requested group. Note the difference between the name and the endpoint.
