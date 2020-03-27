@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/22
 
 ## What it does
 A `POST` request to `/groups/{id}/members/{user}` adds a user to the group. Note the difference between the name and the endpoint.
