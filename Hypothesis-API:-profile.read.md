@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/24
 
 ## What it does
 A `GET` request to `/profile` returns profile information for the user who made the request.
