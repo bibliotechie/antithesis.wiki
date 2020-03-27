@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/29
 
 ## What it does
 A `PATCH` request to `/users/{username}` modifies the information for that user. Note that this is not for a user modifying their own profile, as it's intended to be run by an authority with the requisite authorization, not regular users.
