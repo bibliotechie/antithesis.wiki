@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/27
 
 ## What it does
 A `POST` request to `/users` creates a new user. Note that this is not a signup form, as it's intended to be run by an existing user (or rather, authority) with the requisite authorization.
