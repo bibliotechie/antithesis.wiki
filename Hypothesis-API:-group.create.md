@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/20
 
 ## What it does
 A `POST` request to `/groups` creates a new private group moderated by the creator. Note the difference between the name and the endpoint.
