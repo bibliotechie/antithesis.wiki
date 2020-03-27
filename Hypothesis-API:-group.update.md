@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/18
 
 ## What it does
 A `PATCH` request to `/groups/{id}` modifies the requested group. Note the difference between the name and the endpoint.
