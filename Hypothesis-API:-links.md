@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/30
 
 ## What it does
 A `GET` request to `/links` appears to return a dictionary of links used by the client. Note that this API endpoint does not appear to be documented anywhere upstream, but was observed in practice. The [[API index|Hypothesis API: index]] does list it, describing it as "URL templates for generating URLs for HTML pages".
