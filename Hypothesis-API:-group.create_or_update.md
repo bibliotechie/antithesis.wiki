@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/19
 
 ## What it does
 A `PUT` request to `/groups/{id}` modifies or creates the requested group. Note the difference between the name and the endpoint.
