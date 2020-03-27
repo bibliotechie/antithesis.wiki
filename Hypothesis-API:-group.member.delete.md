@@ -1,4 +1,4 @@
-Tracking issue: TBD
+Tracking issue: https://github.com/bibliotechie/antithesis/issues/23
 
 ## What it does
 A `DELETE` request to `/groups/{id}/members/{user}` removes a user from the group. Note the difference between the name and the endpoint.
