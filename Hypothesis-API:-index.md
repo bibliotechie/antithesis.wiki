@@ -1,10 +1,10 @@
 Tracking issue: https://github.com/bibliotechie/antithesis/issues/7
 
 ## What it does
-A `GET` request to `/`, i.e., the root (e.g., `api.example.com/api/`), returns a JSON representation of the available API endpoints. It refers to itself as "index".
+A `GET` request to `/`, i.e., the root (e.g., `api.example.com/api/`), returns a JSON representation of the available API endpoints.
 
 ## Do we need it?
-The client requests it, even when logged out, but we don't yet know why. Requires more investigation.
+Yes. Highest priority for MVP, and will require updating as we implement more endpoints. The client uses this endpoint to map the names of endpoints to their locations. I.e., if we implement a part of the API but don't add it here with the correct name and URL, the client will not be able to use it.
 
 ## What it looks like
 Recorded from a logged out page load.
