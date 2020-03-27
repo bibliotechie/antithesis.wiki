@@ -1,7 +1,7 @@
 Tracking issue: TBD
 
 ## What it does
-A `get` request to `/links` appears to return a dictionary of links used by the client. Note that this API endpoint does not appear to be documented anywhere upstream, but was observed in practice. The [[API index|Hypothesis API: GET root]] does list it, describing it as "URL templates for generating URLs for HTML pages".
+A `get` request to `/links` appears to return a dictionary of links used by the client. Note that this API endpoint does not appear to be documented anywhere upstream, but was observed in practice. The [[API index|Hypothesis API: index]] does list it, describing it as "URL templates for generating URLs for HTML pages".
 
 ## Do we need it?
 The client appears to always use this. Our options for MVP are to implement it, or to modify the client so it figures this information out for itself (since these links are no longer external). Normally we opt to preserve the API, but the fact this isn't part of the documented API gives more room to decide.
