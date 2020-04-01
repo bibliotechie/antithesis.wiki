@@ -1,17 +1,19 @@
 Tracking issue: https://github.com/bibliotechie/antithesis/issues/7
 
 ## What it does
-A `GET` request to `/`, i.e., the root (e.g., `api.example.com/api/`), returns a JSON representation of the available API endpoints.
+A `GET` request to `/` --- i.e., the root (e.g., `http://example.com/api/`) --- returns a JSON representation of the available API endpoints.
 
 ## Do we need it?
 Yes. Highest priority for MVP, and will require updating as we implement more endpoints. The client uses this endpoint to map the names of endpoints to their locations. I.e., if we implement a part of the API but don't add it here with the correct name and URL, the client will not be able to use it.
 
 ## What it looks like
-Recorded from a logged out page load.
+The response is a JSON representation of a single object, `"links"`, that maps to objects representing a "class" of API endpoints (I don't know the correct terminology), or a single API endpoint. Each "class" contains some number of API endpoints, and potentially sub-classes. Each API endpoint is represented as an object with three fields: `"method"`, which gives the endpoint HTTP method; `"url"`, which gives the location of that endpoint as a URL; and `"desc"`, which gives a very short description of what that endpoint does. See the recorded response below for an example. E.g., the first endpoint represented there is [[annotation.create|Hypothesis API: annotation.create]]. Note that the names of endpoints **do not** necessarily correspond to the location of the endpoint.
+
+The client appears to aggressively cache the response, and it takes no parameters, so it presumably is intended to be completely static.
 
 Params: None
 
-Response (example):
+Response:
 ```
 {
   "JSON": {
