@@ -5,7 +5,7 @@ There are two ways these patches are managed: git commits, and pull requests. We
 When a new upstream release happens, we [rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) the current patch series onto it. This can be done by using the following commands, which use an upgrade from Amusewiki 2.452 to Amusewiki 2.453 (and remote names "upstream" and "origin") as an example:
 ```
 # update our local copy of master, and fetch new release tags
-git checkout master && git pull upstream master
+git checkout master && git pull upstream master && git fetch upstream
 # create a 2.453 branch, forked from our 2.452 branch
 git checkout -b antithesis-2.453 antithesis-2.452
 # rebase patches and merges onto the upstream v_2.453 release tag
